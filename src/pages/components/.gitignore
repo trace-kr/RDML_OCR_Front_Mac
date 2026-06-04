@@ -1,0 +1,14 @@
+# 라이브러리 (용량이 커서 제외)
+node_modules/
+
+# 빌드 결과물 (자동 생성되므로 제외)
+build/
+dist/
+
+# 환경 변수 및 설정 (보안상 제외)
+.env
+.local
+
+# OS 관련 임시 파일
+.DS_Store
+Thumbs.db

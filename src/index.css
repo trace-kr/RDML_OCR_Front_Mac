@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 앱 셸: 문서 레벨 스크롤 제거 — 각 페이지는 내부 영역만 스크롤 (preflight에 border-box 포함) */
+@layer base {
+  html {
+    @apply h-full overflow-hidden overscroll-none;
+  }
+  body {
+    @apply m-0 box-border h-full min-h-0 overflow-hidden overscroll-none;
+  }
+  #root {
+    @apply box-border h-full min-h-0 w-full max-w-full overflow-hidden;
+  }
+}

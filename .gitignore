@@ -1,0 +1,72 @@
+# ==========================================
+# 1. Node / React (Front)
+# ==========================================
+node_modules/
+.npm/
+.pnpm-store/
+dist/
+.vite/
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# 2. Python 등 (하위 폴더 혼재 시)
+# ==========================================
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 테스트 및 로컬 디버깅 로그 제외
+debug_logs/
+
+# 로컬 SQLite 데이터베이스 파일 (이관 예정이므로 원본 소스 보호)
+receipts.db
+
+# 파이인스톨러 빌드 파일
+*.spec
+main.exe
+ReceiptSystem.exe
+
+# ==========================================
+# 3. Mac M4 전용
+# ==========================================
+# macOS 시스템이 자동으로 생성하는 폴더/파일 메타데이터 메인 플래그
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 썸네일 및 데스크톱 서비스 캐시
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Mac 전용 파이썬 가상환경 폴더
+venv_mac/
